@@ -20,6 +20,14 @@ lib.recurseIntoAttrs (
       manifest = ./proton-cachyos-bin/manifest-x86-64-v3.toml;
       suffix = "x86-64-v3";
     };
+    proton-cachyos-bin-llvm = self.proton-cachyos-bin.override {
+      manifest = ./proton-cachyos-bin/manifest-x86-64-llvm.toml;
+      suffix = "x86-64-llvm";
+    };
+    proton-cachyos-bin-x86-64-v3-llvm = self.proton-cachyos-bin.override {
+      manifest = ./proton-cachyos-bin/manifest-x86-64-v3-llvm.toml;
+      suffix = "x86-64-v3-llvm";
+    };
 
     proton-ge-custom-bin = self.callPackage ./proton-ge-custom-bin { };
   })

@@ -1,0 +1,4 @@
+[proton]
+name = "Proton-CachyOS (LLVM)"
+variant = "proton-cachyos-x86-64-llvm"
+latest = ""
