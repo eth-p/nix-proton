@@ -272,3 +272,17 @@ sha256 = "sha256-fh20676ljwJAZScDxY7DLZxtxX+WUKJnCQYpXz2Re8w="
 release = "GE-Proton11-17"
 file = "GE-Proton11-17-x86_64.tar.gz"
 sha256 = "sha256-LqhWt4WF2iaFgJUAHC9B2q5LQYwCTSaqdS57Jg/pTHg="
+
+[version.11-18]
+package = "11-18"
+date = "2026-12-12T09:47:29Z"
+
+[version.11-18.download.aarch64-linux]
+release = "GE-Proton11-18"
+file = "GE-Proton11-18-aarch64.tar.gz"
+sha256 = "sha256-iKSU+QQ+pidj7CjSozFlOKbWkdEtHBgx7VAvPqftsJw="
+
+[version.11-18.download.x86_64-linux]
+release = "GE-Proton11-18"
+file = "GE-Proton11-18-x86_64.tar.gz"
+sha256 = "sha256-EmznrAZf7ZojnhGQ5RjQZduS3dYu83rbsH1MT3eiIc4="
