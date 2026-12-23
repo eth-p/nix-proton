@@ -29,6 +29,8 @@ creating local protonfixes.
 |:--|:--|:--|
 |`packages.${system}.proton-cachyos-bin-${version}`|[proton-cachyos]|x86_64, aarch64|
 |`packages.${system}.proton-cachyos-bin-x86-64-v3-${version}`|[proton-cachyos]|x86_64|
+|`packages.${system}.proton-cachyos-bin-x86-64-llvm-${version}`|[proton-cachyos]|x86_64|
+|`packages.${system}.proton-cachyos-bin-x86-64-v3-llvm-${version}`|[proton-cachyos]|x86_64|
 |`packages.${system}.proton-ge-custom-bin-${version}`|[proton-ge-custom]|x86_64, aarch64|
 
 >[!TIP]

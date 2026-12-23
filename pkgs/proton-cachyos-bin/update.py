@@ -27,8 +27,10 @@ class Updater(GitHubReleaseUpdater):
     repo = github.get_repo("CachyOS", "proton-cachyos")
     manifest = manifests.load(join(PDIR, "manifest.toml"))
     manifest_x86_64_v3 = manifests.load(join(PDIR, "manifest-x86-64-v3.toml"))
+    manifest_x86_64_llvm = manifests.load(join(PDIR, "manifest-x86-64-llvm.toml"))
+    manifest_x86_64_v3_llvm = manifests.load(join(PDIR, "manifest-x86-64-v3-llvm.toml"))
 
-    assert_num_assets_added = 3
+    assert_num_assets_added = 5
 
     @override
     def get_version_name(self) -> str:
@@ -54,6 +56,22 @@ class Updater(GitHubReleaseUpdater):
             self.add_download_to_manifest(
                 system="x86_64-linux",
                 manifest=self.manifest_x86_64_v3,
+            )
+            return
+
+        # x86_64-linux (LLVM)
+        if file.endswith("-slr-x86_64-llvm.tar.xz"):
+            self.add_download_to_manifest(
+                system="x86_64-linux",
+                manifest=self.manifest_x86_64_llvm,
+            )
+            return
+
+        # x86_64-linux (x86-64-v3, LLVM)
+        if file.endswith("-slr-x86_64_v3-llvm.tar.xz"):
+            self.add_download_to_manifest(
+                system="x86_64-linux",
+                manifest=self.manifest_x86_64_v3_llvm,
             )
             return
 
