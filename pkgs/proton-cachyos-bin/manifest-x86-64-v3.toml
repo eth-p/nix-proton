@@ -69,3 +69,12 @@ date = "2026-10-20T21:21:40Z"
 release = "cachyos-11.0-20261015-slr"
 file = "proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz"
 sha256 = "sha256-TxJb19LHJNx9LQVTykLxjGcCKmAG6GKf5/eNFgqevfs="
+
+[version."11.0-20261203"]
+package = "11-0-20261203"
+date = "2026-12-13T20:00:07Z"
+
+[version."11.0-20261203".download.x86_64-linux]
+release = "cachyos-11.0-20261203-slr"
+file = "proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz"
+sha256 = "sha256-81GiyylbgexgKtoL9WND2oI8Sb2FYsloA2L3BY7okuI="
