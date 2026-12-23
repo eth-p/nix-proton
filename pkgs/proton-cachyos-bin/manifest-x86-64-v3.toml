@@ -1,7 +1,7 @@
 [proton]
 name = "Proton-CachyOS (x86_64_v3)"
 variant = "proton-cachyos-x86-64-v3"
-latest = "11.0-20261015"
+latest = "11.0-20261204"
 
 [version."11.0-20260602"]
 package = "11-0-20260602"
@@ -78,3 +78,12 @@ date = "2026-12-13T20:00:07Z"
 release = "cachyos-11.0-20261203-slr"
 file = "proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz"
 sha256 = "sha256-81GiyylbgexgKtoL9WND2oI8Sb2FYsloA2L3BY7okuI="
+
+[version."11.0-20261204"]
+package = "11-0-20261204"
+date = "2026-12-16T21:10:30Z"
+
+[version."11.0-20261204".download.x86_64-linux]
+release = "cachyos-11.0-20261204-slr"
+file = "proton-cachyos-11.0-20261204-slr-x86_64_v3.tar.xz"
+sha256 = "sha256-h11fT9gq/J8KEnAHMJL9hIVeMry3tIl59uTrLK+4cuk="
