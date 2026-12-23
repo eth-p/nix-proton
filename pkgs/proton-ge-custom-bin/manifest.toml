@@ -1,7 +1,7 @@
 [proton]
 name = "GE-Proton"
 variant = "proton-ge-custom"
-latest = "11-17"
+latest = "11-19"
 
 [version.11-1]
 package = "11-1"
@@ -286,3 +286,17 @@ sha256 = "sha256-iKSU+QQ+pidj7CjSozFlOKbWkdEtHBgx7VAvPqftsJw="
 release = "GE-Proton11-18"
 file = "GE-Proton11-18-x86_64.tar.gz"
 sha256 = "sha256-EmznrAZf7ZojnhGQ5RjQZduS3dYu83rbsH1MT3eiIc4="
+
+[version.11-19]
+package = "11-19"
+date = "2026-12-14T19:26:15Z"
+
+[version.11-19.download.aarch64-linux]
+release = "GE-Proton11-19"
+file = "GE-Proton11-19-aarch64.tar.gz"
+sha256 = "sha256-7cM21VOL7AihOmCjCN32tAYsCjnltcAdpif0TAi/WnE="
+
+[version.11-19.download.x86_64-linux]
+release = "GE-Proton11-19"
+file = "GE-Proton11-19-x86_64.tar.gz"
+sha256 = "sha256-hPipBrO/BZdIkFDdxwnyBboTZo3r60EuJskhZ1uHf58="
