@@ -99,3 +99,17 @@ sha256 = "sha256-woSfYgJqSUv2pDo2s1pjs7eW1IDRQe6hJdEXtA8PQQc="
 release = "cachyos-11.0-20261015-slr"
 file = "proton-cachyos-11.0-20261015-slr-x86_64.tar.xz"
 sha256 = "sha256-NeFuq2NnJOPteqji28M+uOEC4MY7vCi1o5r1RMddW9M="
+
+[version."11.0-20261203"]
+package = "11-0-20261203"
+date = "2026-12-13T20:00:07Z"
+
+[version."11.0-20261203".download.aarch64-linux]
+release = "cachyos-11.0-20261203-slr"
+file = "proton-cachyos-11.0-20261203-slr-arm64.tar.xz"
+sha256 = "sha256-keZeHR9Ge2ic8juzFnYooTbqvcfHhQgPAD9kqPA7KBk="
+
+[version."11.0-20261203".download.x86_64-linux]
+release = "cachyos-11.0-20261203-slr"
+file = "proton-cachyos-11.0-20261203-slr-x86_64.tar.xz"
+sha256 = "sha256-1DVVtQvzMyRL08Y3KHMBqGcD+PhZHW6dw3Mjvpux40s="
